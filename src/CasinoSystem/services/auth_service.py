@@ -1,5 +1,5 @@
 import hashlib
-from src.CasinoSystem.repositories import user_repository
+from src.CasinoSystem.repositories import user_repository, bank_accounts_repository
 from src.CasinoSystem.models.users import Users
 
 ADMIN_ROLE_ID = 1
@@ -29,8 +29,13 @@ def register_player(
         login: str,
         password: str
 ):
+    if (name == "") or (surname == "") or (login == "") or (password == ""):
+        raise Exception("Поля кроме отчества не может быть пустыми.")
+
     if user_repository.get_by_login(login):
         raise Exception("Пользователь уже существует")
+
+    bank_accounts_repository.create(0,0)
 
     user_repository.create(
         name=name,
@@ -65,6 +70,8 @@ def register_librarian(
 def create_default_admin():
     if user_repository.get_by_login("admin"):
         return
+
+    bank_accounts_repository.create(1000000,0)
 
     user_repository.create(
         name="System",
