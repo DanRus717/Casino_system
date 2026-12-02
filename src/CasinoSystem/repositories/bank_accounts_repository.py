@@ -35,7 +35,7 @@ def get_by_id(account_id: int) -> Bank_accounts | None:
     return _map(row) if row else None
 
 
-def get_all() -> list[Bank_accounts]:
+def get_all_accounts() -> list[Bank_accounts]:
     conn = get_connection()
     cur = conn.cursor()
 
@@ -75,7 +75,7 @@ def delete_account(account_id:int):
     cur.execute("""
             DELETE from bank_accounts
             WHERE account_id = ?
-            """, (account_id))
+            """, (account_id,))
 
     conn.commit()
     conn.close()

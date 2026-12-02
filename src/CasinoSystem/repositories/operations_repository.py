@@ -23,7 +23,7 @@ def create(operation_type: bool, user_operator: int, amount: int):
     conn.close()
 
 
-def get_by_operator(user_operator: int) -> Operations | None:
+def get_by_operator(user_operator: int) -> list[Operations]:
     conn = get_connection()
     cur = conn.cursor()
 
@@ -33,13 +33,13 @@ def get_by_operator(user_operator: int) -> Operations | None:
                 WHERE user_operator = ?
                 """, (user_operator,))
 
-    row = cur.fetchone()
+    rows = cur.fetchall()
     conn.close()
 
-    return _map(row) if row else None
+    return [_map(r) for r in rows]
 
 
-def get_all() -> list[Operations]:
+def get_all_operations() -> list[Operations]:
     conn = get_connection()
     cur = conn.cursor()
 
