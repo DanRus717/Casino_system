@@ -1,0 +1,5 @@
+﻿user_id,name,surname,patronymic,login,password_hash,date_of_reg,date_last_enter,role.user_role_id,role.name,bank_account.account_id,bank_account.money,bank_account.profit,bank_account
+1,System,Admin,,admin,8c6976e5b5410415bde908bd4dee15dfb167a9c873fc4bb8a81f6f2ab448a918,2026-11-29,2026-11-29,1,Admin,1,999900,-100,
+2,default,player,,defus,03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4,2026-11-29,2026-11-29,3,Blocked,,,,
+3,another,user,,anus,03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4,2026-11-29,2026-11-29,2,Player,3,0,-100,
+4,block,user,,blus,4654d793972c3b6a1d48fb0ab58d9cb0de46c3d33d605f9222c283dfaa12d420,2026-11-30,2026-11-30,3,Blocked,,,,

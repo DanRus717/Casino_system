@@ -1,0 +1,70 @@
+[
+    {
+        "user_id": 1,
+        "name": "System",
+        "surname": "Admin",
+        "patronymic": null,
+        "login": "admin",
+        "password_hash": "8c6976e5b5410415bde908bd4dee15dfb167a9c873fc4bb8a81f6f2ab448a918",
+        "date_of_reg": "2026-11-29",
+        "date_last_enter": "2026-11-29",
+        "role": {
+            "user_role_id": 1,
+            "name": "Admin"
+        },
+        "bank_account": {
+            "account_id": 1,
+            "money": 999900,
+            "profit": -100
+        }
+    },
+    {
+        "user_id": 2,
+        "name": "default",
+        "surname": "player",
+        "patronymic": "",
+        "login": "defus",
+        "password_hash": "03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4",
+        "date_of_reg": "2026-11-29",
+        "date_last_enter": "2026-11-29",
+        "role": {
+            "user_role_id": 3,
+            "name": "Blocked"
+        },
+        "bank_account": null
+    },
+    {
+        "user_id": 3,
+        "name": "another",
+        "surname": "user",
+        "patronymic": "",
+        "login": "anus",
+        "password_hash": "03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4",
+        "date_of_reg": "2026-11-29",
+        "date_last_enter": "2026-11-29",
+        "role": {
+            "user_role_id": 2,
+            "name": "Player"
+        },
+        "bank_account": {
+            "account_id": 3,
+            "money": 0,
+            "profit": -100
+        }
+    },
+    {
+        "user_id": 4,
+        "name": "block",
+        "surname": "user",
+        "patronymic": "",
+        "login": "blus",
+        "password_hash": "4654d793972c3b6a1d48fb0ab58d9cb0de46c3d33d605f9222c283dfaa12d420",
+        "date_of_reg": "2026-11-30",
+        "date_last_enter": "2026-11-30",
+        "role": {
+            "user_role_id": 3,
+            "name": "Blocked"
+        },
+        "bank_account": null
+    }
+]

@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='utf-8'?>
+<users>
+    <user>
+        <user_id>1</user_id>
+        <name>System</name>
+        <surname>Admin</surname>
+        <patronymic />
+        <login>admin</login>
+        <password_hash>8c6976e5b5410415bde908bd4dee15dfb167a9c873fc4bb8a81f6f2ab448a918</password_hash>
+        <date_of_reg>2026-11-29</date_of_reg>
+        <date_last_enter>2026-11-29</date_last_enter>
+        <role>
+            <user_role_id>1</user_role_id>
+            <name>Admin</name>
+        </role>
+        <bank_account>
+            <account_id>1</account_id>
+            <money>999900</money>
+            <profit>-100</profit>
+        </bank_account>
+    </user>
+    <user>
+        <user_id>2</user_id>
+        <name>default</name>
+        <surname>player</surname>
+        <patronymic />
+        <login>defus</login>
+        <password_hash>03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4</password_hash>
+        <date_of_reg>2026-11-29</date_of_reg>
+        <date_last_enter>2026-11-29</date_last_enter>
+        <role>
+            <user_role_id>3</user_role_id>
+            <name>Blocked</name>
+        </role>
+        <bank_account />
+    </user>
+    <user>
+        <user_id>3</user_id>
+        <name>another</name>
+        <surname>user</surname>
+        <patronymic />
+        <login>anus</login>
+        <password_hash>03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4</password_hash>
+        <date_of_reg>2026-11-29</date_of_reg>
+        <date_last_enter>2026-11-29</date_last_enter>
+        <role>
+            <user_role_id>2</user_role_id>
+            <name>Player</name>
+        </role>
+        <bank_account>
+            <account_id>3</account_id>
+            <money>0</money>
+            <profit>-100</profit>
+        </bank_account>
+    </user>
+    <user>
+        <user_id>4</user_id>
+        <name>block</name>
+        <surname>user</surname>
+        <patronymic />
+        <login>blus</login>
+        <password_hash>4654d793972c3b6a1d48fb0ab58d9cb0de46c3d33d605f9222c283dfaa12d420</password_hash>
+        <date_of_reg>2026-11-30</date_of_reg>
+        <date_last_enter>2026-11-30</date_last_enter>
+        <role>
+            <user_role_id>3</user_role_id>
+            <name>Blocked</name>
+        </role>
+        <bank_account />
+    </user>
+</users>
