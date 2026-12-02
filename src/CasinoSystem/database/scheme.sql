@@ -16,22 +16,25 @@ CREATE TABLE bank_accounts(
 
 CREATE TABLE users(
     user_id INTEGER PRIMARY KEY AUTOINCREMENT,
-    FOREIGN KEY (user_role) REFERENCES (user_role_id),
-    FOREIGN KEY (bank_id) REFERENCES (account_id),
+    user_role INTEGER NOT NULL,
+    bank_id INTEGER,
     name TEXT NOT NULL,
     surname TEXT NOT NULL,
     patronymic TEXT,
     login TEXT NOT NULL UNIQUE,
     password_hash TEXT NOT NULL,
     date_of_reg DATE NOT NULL,
-    date_last_enter DATE NOT NULL
+    date_last_enter DATE NOT NULL,
+    FOREIGN KEY (user_role) REFERENCES user_roles(user_role_id),
+    FOREIGN KEY (bank_id) REFERENCES bank_accounts(account_id)
 );
 
 CREATE TABLE operations(
     operation_id INTEGER PRIMARY KEY AUTOINCREMENT,
     operation_type BIT,
-    FOREIGN KEY (user_operator) REFERENCES (user_id),
-    amount INTEGER NOT NULL
+    user_operator INTEGER NOT NULL,
+    amount INTEGER NOT NULL,
+    FOREIGN KEY (user_operator) REFERENCES users(user_id)
 );
 
 INSERT INTO user_roles (name)
