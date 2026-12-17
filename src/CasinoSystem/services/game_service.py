@@ -20,7 +20,7 @@ def game(bet:int, user_id:int):
     if user.user_role == 3:
         raise Exception("Заблокированный не может играть.")
 
-    if randint(1,100)>70:
+    if randint(1,100)>65:
         bank_accounts_repository.update(bank.account_id, bank.money+bet, bank.profit-bet)
         bank_accounts_repository.update(1, casino.money-bet, casino.profit-bet)
         return "Win."

@@ -35,21 +35,3 @@ def register():
         print("\nРегистрация успешна")
     except Exception as e:
         print(f"\nОшибка: {e}")
-
-"""
-def register_librarian_ui():
-    print("\n=== Регистрация библиотекаря ===")
-
-    name = input("Имя: ")
-    surname = input("Фамилия: ")
-    patronymic = input("Отчество: ")
-
-    login_value = input("Логин: ")
-    password_value = input("Пароль: ")
-
-    try:
-        register_librarian(name, surname, patronymic, login_value, password_value)
-        print("\nБиблиотекарь создан")
-    except Exception as e:
-        print(f"\nОшибка: {e}")
-"""

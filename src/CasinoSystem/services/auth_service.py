@@ -33,7 +33,7 @@ def register_player(
         raise Exception("Поля кроме отчества не может быть пустыми.")
 
     if user_repository.get_by_login(login):
-        raise Exception("Пользователь уже существует")
+        raise Exception("Пользователь с таким логином уже существует")
 
     bank_accounts_repository.create(0,0)
 

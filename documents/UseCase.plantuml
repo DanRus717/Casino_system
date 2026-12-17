@@ -2,7 +2,7 @@
 left to right direction
 
 actor "Администратор" as Admin
-actor "Пользователь" as User
+actor "Игрок" as User
 
 rectangle "Casino" {
     usecase "Вход в систему" as UC_LoginAdmin
@@ -12,7 +12,9 @@ rectangle "Casino" {
     usecase "Вход в систему" as UC_LoginUser
 
     usecase "Просмотр списка клиентов" as Watch_Clients
-    usecase "Удаление клиента" as Delete_Client
+    usecase "Просмотр операций клиента" as Watch_Client_Operations
+    usecase "Просмотр всех операций" as Watch_Operations
+    usecase "Просмотр банковских аккаунтов" as Watch_Accounts
     usecase "Занесение гостя в черный список" as Blacklist
 
     usecase "Ввод имени пользователя" as Enter_username
@@ -20,18 +22,16 @@ rectangle "Casino" {
 
     usecase "Игра" as Game
     usecase "Сделать ставку" as Bet
-    usecase "Пополнить" as Add_money
-    usecase "Вывести" as Return_money
+    usecase "Пополнить счет" as Add_money
+    usecase "Вывести со счета" as Return_money
 
 }
-usecase "Игра" as Game
-usecase "Сделать ставку" as Bet
-usecase "Пополнить" as Add_money
-usecase "Вывести" as Return_money
 
 Admin -- UC_LoginAdmin
 
-UC_LoginAdmin -- Delete_Client
+UC_LoginAdmin -- Watch_Accounts
+UC_LoginAdmin -- Watch_Client_Operations
+UC_LoginAdmin -- Watch_Operations
 UC_LoginAdmin -- Blacklist
 UC_LoginAdmin -- Watch_Clients
 

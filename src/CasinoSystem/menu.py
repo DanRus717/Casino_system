@@ -115,7 +115,7 @@ def check_menu():
 
         for u in users:
             full_name = f"{u.surname} {u.name} {u.patronymic or ''}"
-            print(f"{u.user_id}. {full_name} - {role_name(u.user_role)}")
+            print(f"{u.user_id}. {full_name} - {role_name(u.user_role)}. Зарегестрирован: {u.date_of_reg}. Последний раз был: {u.date_last_enter}")
 
         print("Нажмите любую кнопку, чтобы выйти.")
         choice = input()
